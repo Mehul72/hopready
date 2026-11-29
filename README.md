@@ -1,5 +1,7 @@
 # HopReady
 
+[Engineering write-up by Mehul Fursule](https://www.mehulfursule.com/work/hopready)
+
 An iPhone trip planner for Greater Sydney for trips that are part drive, part public transport. It compares public transport only, drive and park then ride, getting dropped off then riding, and driving the whole way. Once you have parked, "Take me home" plans the trip back through wherever your car actually is.
 
 Live data comes from Transport for NSW Open Data (public transport, stops, car park occupancy) and the Apple Maps Server API (drive times, places, maps), called from HopReady's own API so the app holds no keys. Demo mode runs the same planner on the device against labelled sample data.
